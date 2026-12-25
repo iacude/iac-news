@@ -1,5 +1,18 @@
 [
   {
+    "title": "Complementary chromatographic methods coupled to high-resolution mass spectrometry for non-target screening: analytical coverage and sources of selectivity",
+    "authors": "Joana Flottmann, Lena Betz, Torsten C. Schmidt, Tobias Bader, Rudi Winzenbacher, Wolfram Seitz",
+    "journal": "Journal of Chromatography A",
+    "abstract": "",
+    "abstract_source": "none",
+    "doi": "10.1016/j.chroma.2026.467756",
+    "url": "https://doi.org/10.1016/j.chroma.2026.467756",
+    "date": "2026-12",
+    "orcid": "0000-0003-1107-4403",
+    "put_code": 237821317,
+    "type": "journal-article"
+  },
+  {
     "title": "3D-Printed BiFeO3@TiO2 Heterojunctions with Post-UV Activation for Enhanced Visible-Light Photocatalytic Degradation of Acyclovir",
     "authors": "Roshanak Mohammadi Siahboomi, Michael S. Leupold, Anam Asghar, Anna R. Ziefuß, Abdoulmajid Eslami, Kateryna Loza, Ulrich Hagemann, Markus Heidelmann, Oleg Prymak, Torsten C. Schmidt, Michael Giese",
     "journal": "ACS Applied Materials & Interfaces",
@@ -803,8 +816,8 @@
     "title": "Ozone Strong Water Dosing as Optimized Ozonation Process for Micropollutants Reduction in Wastewater Treatment Plants",
     "authors": "K. F. Guerrero-Granados, Jan Mante, Midhun Joy, Markus Meier, Andrea Boergers, Stefan Panglisch, Jochen Tuerk",
     "journal": "Ozone: Science & Engineering",
-    "abstract": "Growing concern over potential ecotoxicological problems caused by micropollutants (MPs) in water has led to the application of adsorptive and oxidative advanced treatment technologies at European wastewater treatment plants (WWTPs). Direct dosage of gaseous ozone via diffusers or pump-injection systems is the most common large-scale process applied in water and wastewater treatment. Studies point out that MP removal may take place via the direct, very selective reaction with the ozone molecule as well as the indirect reaction with the very reactive but nonselective hydroxyl radicals. Several process parameters and set-ups may affect the MPs elimination and inhibit or even cause the formation of transformation products (TPs) such as bromate. This work compares an alternative ozone application procedure (the so-called ‘ozone strong water’ dosing – OSW) with standard systems regarding MP elimination, ozone consumption, reaction time, and required plant space. A full-scale OSW system was installed and operated at the WWTP Duisburg-Vierlinden. A significant reduction in the time required to achieve the maximum possible elimination was observed for all six MPs investigated, with a hydraulic reaction time of 8 min. According to a theoretical calculation, the reactor volume could be reduced by two-thirds of the installed volume.",
-    "abstract_source": "semantic_scholar",
+    "abstract": "",
+    "abstract_source": "none",
     "doi": "10.1080/01919512.2024.2336973",
     "url": "http://dx.doi.org/10.1080/01919512.2024.2336973",
     "date": "2024-04-24",
